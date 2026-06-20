@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://polymathr.github.io/smarterbymonday/sitemap.xml
