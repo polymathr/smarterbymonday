@@ -1,0 +1,139 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Make.com Automation Blueprint — 5 No-Code Workflows That Run Your Business | Smarter By Monday</title><meta name="description" content="Step-by-step Make.com automation blueprints. Build 5 practical no-code workflows for content, email, CRM, and social media — no coding required."><link rel="stylesheet" href="/smarterbymonday/css/style.css"></head><body>
+<header class="site-header"><div class="container"><a href="/smarterbymonday/" class="logo">🧠 Smarter By Monday</a><nav class="main-nav"><a href="/smarterbymonday/">Home</a><a href="/smarterbymonday/articles/ai-productivity-workflows/">Productivity</a><a href="/smarterbymonday/articles/best-ai-tools-2025/">AI Tools</a></nav></div></header>
+<article class="article-page"><h1>Make.com Automation Blueprint: 5 No-Code Workflows That Run Your Business</h1><div class="article-meta"><span>14 min read</span><span>June 2025</span></div><div class="article-body">
+<p><em>We may earn a commission when you buy through our links — at zero cost to you.</em></p>
+
+<p>I've built over 50 automations on Make.com (formerly Integromat). Some saved 2 hours a week. A few saved 20+. Here are the 5 most impactful blueprints — the ones that genuinely replaced manual work — with step-by-step instructions you can copy today.</p>
+
+<h2>Make.com vs Zapier: Why Make Wins for Complex Automation</h2>
+<table><thead><tr><th></th><th>Make.com</th><th>Zapier</th></tr></thead><tbody>
+<tr><td>Visual Editor</td><td>✅ Drag-and-drop scenario builder</td><td>❌ Linear step list</td></tr>
+<tr><td>Free Tier</td><td>1,000 ops/month</td><td>100 tasks/month</td></tr>
+<tr><td>Paid Plans</td><td>$9/mo (10K ops)</td><td>$19.99/mo (750 tasks)</td></tr>
+<tr><td>Multi-step Logic</td><td>✅ Routes, filters, iterators, aggregators</td><td>⚠️ Paths (limited, premium)</td></tr>
+<tr><td>Error Handling</td><td>✅ Visual error handlers per module</td><td>⚠️ Basic retry</td></tr>
+<tr><td>Data Transformation</td><td>✅ Built-in functions, JSON, arrays</td><td>⚠️ Formatter (separate steps)</td></tr>
+<tr><td>Execution Logs</td><td>✅ Per-operation, detailed</td><td>✅ Per-task</td></tr>
+<tr><td>Best For</td><td>Complex workflows, data processing</td><td>Simple linear automations</td></tr></tbody></table>
+<p><strong>Rule of thumb:</strong> If your automation has more than 3 steps or needs conditional logic, use Make. If it's "when A happens, do B" and nothing else, Zapier is fine. But at 10x the free ops and half the price, Make wins on value.</p>
+
+<h2>Blueprint #1: AI Blog Post Generator → Social Media</h2>
+<p><strong>Time saved:</strong> 3-5 hours/week</p>
+<p><strong>What it does:</strong> Watches an RSS feed for new blog posts → sends content to Claude AI → generates Twitter threads, LinkedIn posts, and email teasers → publishes across channels.</p>
+<p><strong>How to build it:</strong></p>
+<ol>
+<li><strong>Trigger:</strong> RSS Watch module — monitor your blog's RSS feed for new posts</li>
+<li><strong>Text Parser:</strong> Extract the post title, URL, and first 500 characters</li>
+<li><strong>Claude AI module:</strong> Send a prompt: "Turn this blog post into a 5-tweet thread. URL: [URL]. Title: [Title]. Summary: [Summary]."</li>
+<li><strong>Router:</strong> Split into 3 paths — Twitter, LinkedIn, Email newsletter</li>
+<li><strong>Twitter path:</strong> Post thread via X/Twitter API (or buffer to a Google Sheet for manual review)</li>
+<li><strong>LinkedIn path:</strong> Create a draft post</li>
+<li><strong>Email path:</strong> Add to Mailchimp/ConvertKit draft campaign</li>
+</ol>
+<div class="cta-box"><h3>🔧 Pro Tip</h3><p>Add a "Human Review" step — post to a private Slack channel first. If you react with ✅, the automation publishes. If ❌, it goes to drafts. Best of both worlds.</p></div>
+
+<h2>Blueprint #2: Lead → CRM → Personalized Email (The Sales Engine)</h2>
+<p><strong>Time saved:</strong> 5-8 hours/week per sales rep</p>
+<p><strong>What it does:</strong> New form submission → enriches with Clearbit → creates CRM contact → drafts personalized email → notifies Slack.</p>
+<p><strong>How to build it:</strong></p>
+<ol>
+<li><strong>Trigger:</strong> Watch for new Typeform/JotForm/Webflow form submissions</li>
+<li><strong>Clearbit/Hunter.io:</strong> Enrich the email with company name, role, and LinkedIn profile</li>
+<li><strong>HubSpot/Salesforce module:</strong> Create or update contact with enriched data</li>
+<li><strong>Claude AI:</strong> Generate a personalized email using the company name, role, and your value proposition</li>
+<li><strong>Gmail/Outlook:</strong> Save as draft (never auto-send first touch!)</li>
+<li><strong>Slack:</strong> Notify #sales: "New lead: [Name] at [Company] — draft email ready"</li>
+<li><strong>Google Sheets:</strong> Log the lead for weekly pipeline review</li>
+</ol>
+
+<h2>Blueprint #3: AI Meeting Notes → Notion → Task Creation</h2>
+<p><strong>Time saved:</strong> 2-3 hours/week</p>
+<p><strong>What it does:</strong> Fireflies meeting transcription → Claude extracts action items → creates tasks in project management → syncs summary to Notion.</p>
+<p><strong>How to build it:</strong></p>
+<ol>
+<li><strong>Trigger:</strong> Fireflies webhook — fires when a new meeting transcription is complete</li>
+<li><strong>Claude AI:</strong> "Extract all action items, decisions, and deadlines from this transcript: [Transcript]. Format as JSON with fields: task, assignee, deadline, priority."</li>
+<li><strong>JSON Parser:</strong> Parse the structured output</li>
+<li><strong>Iterator:</strong> Loop through each action item</li>
+<li><strong>Asana/ClickUp/Notion:</strong> Create a task for each action item with deadline and priority</li>
+<li><strong>Notion module:</strong> Create a page with meeting summary, decisions, and links to created tasks</li>
+<li><strong>Slack:</strong> Post summary to team channel</li>
+</ol>
+<p><strong>This workflow alone justified my Make.com subscription.</strong> Every meeting automatically generates tasks. No more "I forgot to follow up on that." <a href="/smarterbymonday/articles/fireflies-ai-review/">See my full Fireflies review →</a></p>
+
+<h2>Blueprint #4: Social Media Content Calendar Auto-Fill</h2>
+<p><strong>Time saved:</strong> 4-6 hours/week</p>
+<p><strong>What it does:</strong> Content ideas from Google Sheet → Claude generates posts → schedules to Buffer/Hootsuite → updates sheet with status.</p>
+<p><strong>How to build it:</strong></p>
+<ol>
+<li><strong>Trigger:</strong> Watch Google Sheets rows — when a new row is added to your "Content Ideas" sheet</li>
+<li><strong>Check:</strong> Only process rows where Status = "Generate"</li>
+<li><strong>Claude AI:</strong> Generate 3 variations for each row (different tones: professional, casual, provocative)</li>
+<li><strong>Google Sheets:</strong> Write the 3 variations back to the row</li>
+<li><strong>Router:</strong> Send to a draft Slack channel for human approval</li>
+<li><strong>Buffer/Hootsuite:</strong> Once approved (manual trigger or sheet update), schedule the post</li>
+<li><strong>Google Sheets:</strong> Update status to "Scheduled" with date/time</li>
+</ol>
+
+<h2>Blueprint #5: Invoice Generator From Time Tracking</h2>
+<p><strong>Time saved:</strong> 2-4 hours/month (freelancers, take note)</p>
+<p><strong>What it does:</strong> Pulls Toggl/Harvest time entries → calculates totals per client → generates PDF invoice → emails to client.</p>
+<p><strong>How to build it:</strong></p>
+<ol>
+<li><strong>Trigger:</strong> Schedule — runs every Friday at 5 PM or first of each month</li>
+<li><strong>Toggl API:</strong> Fetch time entries for each client/project from the period</li>
+<li><strong>Aggregator:</strong> Group entries by client and calculate hours × rate</li>
+<li><strong>Google Docs template:</strong> Populate an invoice template with client name, line items, and total</li>
+<li><strong>PDF.co/Google Docs → PDF:</strong> Convert to PDF</li>
+<li><strong>Gmail:</strong> Send PDF to client with a personalized message</li>
+<li><strong>QuickBooks/Xero:</strong> Log the invoice (if using accounting software)</li>
+</ol>
+<div class="cta-box"><h3>💡 Make This Even Smarter</h3><p>Add a clause in the invoice email: "If paid within 7 days, get 5% off next invoice." Claude can calculate the discounted rate automatically. Then add a follow-up automation: if no reply in 5 days, send a gentle reminder.</p><a href="#" class="btn btn-primary" style="color:#fff">Try Make.com Free →</a></div>
+
+<h2>Make.com Pricing: What You Actually Need</h2>
+<table><thead><tr><th>Plan</th><th>Ops/Month</th><th>Price</th><th>Best For</th></tr></thead><tbody>
+<tr><td>Free</td><td>1,000</td><td>$0</td><td>Testing, learning, 1-2 simple automations</td></tr>
+<tr><td>Core</td><td>10,000</td><td>$9/mo</td><td>Solo operators with 5-10 automations</td></tr>
+<tr><td>Pro</td><td>10,000</td><td>$16/mo</td><td>Freelancers, need multi-step logic</td></tr>
+<tr><td>Teams</td><td>40,000</td><td>$29/mo</td><td>Small teams sharing automations</td></tr>
+<tr><td>Business</td><td>150,000</td><td>Custom</td><td>Agencies, high-volume operations</td></tr></tbody></table>
+<p><strong>Real talk on ops:</strong> Each module execution counts as one operation. A 5-step automation that runs 20 times a day = 100 ops/day = ~3,000 ops/month. The Core plan at $9/month handles most solo needs comfortably.</p>
+
+<h2>Common Make.com Mistakes to Avoid</h2>
+<div class="pros-cons"><div class="pros"><h4>✅ Do This</h4><ul>
+<li>Add error handlers to every scenario</li>
+<li>Use data stores for persistent variables (API keys, counters)</li>
+<li>Test with real data, not dummy inputs</li>
+<li>Set scenario scheduling to "at regular intervals" (not "immediately")</li>
+<li>Name your modules — future you will thank you</li>
+</ul></div><div class="cons"><h4>❌ Avoid This</h4><ul>
+<li>Infinite loops (watch → action → trigger the watch again)</li>
+<li>Using Make for things better done with a database</li>
+<li>Ignoring webhook rate limits on connected services</li>
+<li>Hardcoding values instead of using variables</li>
+<li>Not monitoring failed executions (they pile up silently)</li>
+</ul></div></div>
+
+<h2>Getting Started: Your First 3 Automations</h2>
+<p>Don't try to build all 5 blueprints at once. Start with these 3 in order:</p>
+<ol>
+<li><strong>Week 1:</strong> Form-to-Slack notification — the simplest possible automation. Get comfortable with the visual editor.</li>
+<li><strong>Week 2:</strong> Add Claude AI to an existing workflow — learn how to pass data between modules and use the AI connector.</li>
+<li><strong>Week 3:</strong> Build Blueprint #1 or #2 from this guide — a real workflow that replaces manual work.</li>
+</ol>
+<p>Make.com has a learning curve. The visual editor is intuitive once you understand routers, filters, and iterators — but the first hour can feel overwhelming. Push through. The time savings compound.</p>
+
+<h2>Make.com + AI = The Real Superpower</h2>
+<p>The magic isn't just automation — it's <strong>AI-powered automation</strong>. When you connect Make.com to Claude, ChatGPT, or Perplexity, your workflows don't just move data around. They <em>think</em>. They analyze, summarize, generate, and decide.</p>
+<p>Every blueprint in this guide uses AI. And that's intentional. Pure automation (move this data here) is table stakes. Intelligent automation — where Claude reads your meeting notes and creates the exact tasks needed — is where you 10x your output.</p>
+
+<div class="cta-box"><h3>🚀 Start Automating Today</h3><p>Make.com free tier: 1,000 ops/month. Enough to build and test all 5 blueprints.</p><a href="#" class="btn btn-primary" style="color:#fff">Try Make.com Free →</a></div>
+
+<p><strong>Read next:</strong></p>
+<ul>
+<li><a href="/smarterbymonday/articles/automate-work-with-ai/">Automate Your Work With AI — The Complete Guide →</a></li>
+<li><a href="/smarterbymonday/articles/ai-productivity-workflows/">12 AI Productivity Workflows That Save 10+ Hours/Week →</a></li>
+<li><a href="/smarterbymonday/articles/best-ai-tools-2025/">Best AI Tools of 2025 — Full List →</a></li>
+</ul>
+</div></article>
+<footer class="site-footer"><div class="container"><div class="footer-content"><div class="footer-about"><h3>🧠 Smarter By Monday</h3><p>AI tools and productivity systems that deliver.</p></div></div><div class="footer-bottom"><p>&copy; 2025 Smarter By Monday. Affiliate links may earn us commission.</p></div></div></footer></body></html>
